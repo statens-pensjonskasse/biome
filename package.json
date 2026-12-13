@@ -46,6 +46,6 @@
     "@biomejs/cli-linux-x64": "2.6.10"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11"
+    "@types/node": "^26.6.12"
   }
 }
